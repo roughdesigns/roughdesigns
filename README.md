@@ -1,5 +1,7 @@
 <p align="center">
-<img width="1000" height="462" alt="29_Jun_Sazanami_CG42" src="https://github.com/user-attachments/assets/e891f40c-400b-4fa9-8372-195110277667" />
+<img width="1000" height="462" alt="29_Nozomi_Madoka_CG" src="https://github.com/user-attachments/assets/b40a8910-58bb-4cab-ba91-950784a2986b" />
+
+
 
 <p align="center">
 <details>
@@ -11,7 +13,7 @@
 
 ♯ i collect merch when i have money
 
-♯ nagisa ran, jun sazanami, ibara saeguse nonsharing gachikoi
+♯ nagisa ran, jun sazanami, ibara saegusa & nozomi madoka nonsharing gachikoi
 
 ♯ main oshis are nagisa and jun, I switch between them sometimes
 
