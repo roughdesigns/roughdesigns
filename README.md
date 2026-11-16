@@ -1,5 +1,5 @@
 <p align="center">
-<img width="1000" height="462" alt="29_Nozomi_Madoka_CG" src="https://github.com/user-attachments/assets/b40a8910-58bb-4cab-ba91-950784a2986b" />
+<img width="1000" height="462" alt="(The_Passion_of_Pursuit)_Nagisa_Ran_CG" src="https://github.com/user-attachments/assets/479ecaa3-2952-41ef-a364-50cd46e489d2" />
 
 
 
