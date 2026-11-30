@@ -1,26 +1,20 @@
-<p align="center">
-<img width="1000" height="462" alt="(The_Passion_of_Pursuit)_Nagisa_Ran_CG" src="https://github.com/user-attachments/assets/479ecaa3-2952-41ef-a364-50cd46e489d2" />
+<table align="center">
+  <tr>
+    <td align="center">
+<img width="642" height="590" alt="Untitled199_20261130202920" src="https://github.com/user-attachments/assets/a63a1ea0-12af-4ba6-8b3d-f108a2882629" />
+    </td>
+    <td align="center">
+    <img width="436" height="436" alt="Untitled200_20261130203935" src="https://github.com/user-attachments/assets/7e04ad77-9f2a-42ff-aeeb-af86d48a6d71" />
 
+  <br>
+ <p align="center">
+  αƙι / αƙιɾα
+   
+  ʝυɳ & ɳαɠιʂα ɳʂ ɠαƈԋιƙσι
+  
+  αƙι ꨄ︎ ƙαȥυ
 
-
-<p align="center">
-<details>
-<summary>info</summary>
-
-♯ aki or akira
-
-♯ edenP
-
-♯ i collect merch when i have money
-
-♯ nagisa ran, jun sazanami, ibara saegusa & nozomi madoka nonsharing gachikoi
-
-♯ main oshis are nagisa and jun, I switch between them sometimes
-
-♯ i love my boyfriend kazuzu
-
-♯ thad, adora, maple - my gang
-
-♯ kage my twinoomf
-
-</details>
+ ɳαƚԋαɳιҽʅ ƙυɾƚȥႦҽɾɠ & ɳαɠιʂα ɾαɳ ϝιƈƚƙιɳ
+  </td>
+  </tr>
+</table>
