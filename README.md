@@ -15,6 +15,10 @@
   αƙι ꨄ︎ ƙαȥυ
 
  ɳαƚԋαɳιҽʅ ƙυɾƚȥႦҽɾɠ & ɳαɠιʂα ɾαɳ ϝιƈƚƙιɳ
+
+ [𝒹𝑒𝒹𝒾𝒸𝒶𝓉𝑒𝒹](https://akikazu.straw.page) ,
+ [𝓉𝓇𝑒𝑒](https://colormytree.me/2026/01M8PTFVYDMHF7PPER405SKMFT) ,
+ [𝓈𝓉𝓇𝒶𝓌𝓅𝒶𝑔𝑒](https://anominous.straw.page)
   </td>
   </tr>
 </table>
